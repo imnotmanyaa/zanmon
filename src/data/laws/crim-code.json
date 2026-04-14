@@ -1,0 +1,8 @@
+{
+  "id": "crim-code",
+  "title": "Уголовный кодекс Республики Казахстан",
+  "sourceUrl": "https://adilet.zan.kz/rus/docs/K1400000226",
+  "lastScraped": "2026-04-14T14:29:49.486Z",
+  "contentSnippet": "if (window.defineRecWidget){ window.defineRecWidget({ containerId: \"sticky-id\", plId: \"6015\", prId: \"6015-360\", product: \"st\", }) }else{ window.recWait = window.recWait || []; window.recWait.push({ containerId: \"sticky-id\", plId: \"6015\", prId: \"6015-360\", product: \"st\", }) }; if (window.defineRecWidget){ window.defineRecWidget({ containerId: \"sidest-id\", plId: \"6015\", prId: \"6015-17\", product: \"sidest\", }) }else{ window.recWait = window.recWait || []; window.recWait.push({ containerId: \"sidest-i...",
+  "articles": []
+}
